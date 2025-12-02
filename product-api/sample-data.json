@@ -1,0 +1,140 @@
+[
+  {
+    "product_id": "PROD-001",
+    "name": "Wireless Headphones",
+    "category": "Electronics",
+    "brand": "TechBrand",
+    "price": 99.99,
+    "specifications": {
+      "battery_life": "20 hours",
+      "connectivity": "Bluetooth 5.0",
+      "weight": "250g"
+    },
+    "created_at": "2024-12-02T16:41:54Z"
+  },
+  {
+    "product_id": "PROD-002",
+    "name": "Gaming Laptop",
+    "category": "Computers",
+    "brand": "GameTech",
+    "price": 1299.99,
+    "specifications": {
+      "processor": "Intel i7",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "graphics": "RTX 3060"
+    },
+    "created_at": "2024-12-02T16:42:00Z"
+  },
+  {
+    "product_id": "PROD-003",
+    "name": "Smart Watch",
+    "category": "Wearables",
+    "brand": "FitTech",
+    "price": 249.99,
+    "specifications": {
+      "display": "1.4 inch OLED",
+      "battery_life": "7 days",
+      "water_resistance": "50m",
+      "sensors": ["heart rate", "GPS", "accelerometer"]
+    },
+    "created_at": "2024-12-02T16:42:10Z"
+  },
+  {
+    "product_id": "PROD-004",
+    "name": "Coffee Maker",
+    "category": "Appliances",
+    "brand": "BrewMaster",
+    "price": 89.99,
+    "specifications": {
+      "capacity": "12 cups",
+      "features": ["programmable", "auto-shutoff"],
+      "dimensions": "14x10x12 inches"
+    },
+    "created_at": "2024-12-02T16:42:20Z"
+  },
+  {
+    "product_id": "PROD-005",
+    "name": "Running Shoes",
+    "category": "Footwear",
+    "brand": "SportFlex",
+    "price": 129.99,
+    "specifications": {
+      "material": "mesh upper",
+      "sole": "rubber",
+      "sizes": ["7", "8", "9", "10", "11", "12"],
+      "colors": ["black", "white", "blue"]
+    },
+    "created_at": "2024-12-02T16:42:30Z"
+  },
+  {
+    "product_id": "PROD-006",
+    "name": "Smartphone",
+    "category": "Electronics",
+    "brand": "MobileTech",
+    "price": 699.99,
+    "specifications": {
+      "screen": "6.1 inch",
+      "storage": "128GB",
+      "camera": "48MP",
+      "battery": "3000mAh"
+    },
+    "created_at": "2024-12-02T16:42:40Z"
+  },
+  {
+    "product_id": "PROD-007",
+    "name": "Desk Chair",
+    "category": "Furniture",
+    "brand": "ComfortSeating",
+    "price": 199.99,
+    "specifications": {
+      "material": "mesh back",
+      "adjustable": true,
+      "weight_capacity": "300lbs",
+      "warranty": "5 years"
+    },
+    "created_at": "2024-12-02T16:42:50Z"
+  },
+  {
+    "product_id": "PROD-008",
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "brand": "SoundWave",
+    "price": 59.99,
+    "specifications": {
+      "battery_life": "12 hours",
+      "range": "30 feet",
+      "water_resistant": true,
+      "power": "20W"
+    },
+    "created_at": "2024-12-02T16:43:00Z"
+  },
+  {
+    "product_id": "PROD-009",
+    "name": "Yoga Mat",
+    "category": "Fitness",
+    "brand": "FlexFit",
+    "price": 29.99,
+    "specifications": {
+      "thickness": "6mm",
+      "material": "TPE",
+      "dimensions": "72x24 inches",
+      "non_slip": true
+    },
+    "created_at": "2024-12-02T16:43:10Z"
+  },
+  {
+    "product_id": "PROD-010",
+    "name": "Kitchen Knife Set",
+    "category": "Kitchenware",
+    "brand": "SharpEdge",
+    "price": 149.99,
+    "specifications": {
+      "pieces": 8,
+      "material": "stainless steel",
+      "includes": ["chef knife", "paring knife", "bread knife", "utility knife"],
+      "dishwasher_safe": true
+    },
+    "created_at": "2024-12-02T16:43:20Z"
+  }
+]
